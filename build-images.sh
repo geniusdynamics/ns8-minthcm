@@ -50,7 +50,7 @@ buildah config --entrypoint=/ \
 	--label="org.nethserver.tcp-ports-demand=2" \
 	--label="org.nethserver.rootfull=0" \
     --label="org.nethserver.min-core=3.0.0" \
-	--label="org.nethserver.images=docker.io/percona:9.7 docker.io/minthcm/minthcm:latest docker.elastic.co/elasticsearch/elasticsearch:7.9.3" \
+	--label="org.nethserver.images=docker.io/percona:9.7.4-4 docker.io/minthcm/minthcm:latest docker.elastic.co/elasticsearch/elasticsearch:7.9.3" \
 	"${container}"
 # Commit the image
 buildah commit "${container}" "${repobase}/${reponame}"
